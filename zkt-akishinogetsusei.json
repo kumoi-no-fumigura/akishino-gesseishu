@@ -21824,9 +21824,303 @@
     18
    ],
    "no": null,
-   "kotobagaki": "ca神風や御裳濯川のそのかみに契りし〓との末を違ふな三露磨く玉串のはの玉ゆらも懸し頼みの忘れやはする三伊勢島や湖干も知ず袖潘て生るかひ無世にもふる哉三今日といへば春のしるしを宮川の岸の杉村色變る也〓新玉の年や神代にかへるらむ御袋灌川の春のはつ風和ぐる光にしるし春の日の惠みに花は咲く世なり鬼短三笠山我世を松の蔭に居てよそに過ぐさむ梅雨の頃一報もしな佐保の川風神さびて汀の衛八千代とぞ鳴く心いにしへの鶴の林に散る花の匂をよする志賀の浦風加朝日さすそなたの空の光こそ山かげ照す主なりけれ○道をかへて此の世に跡を垂るゝかな終迎へむ紫の雲一枯れはつる梢に花も咲きぬべし神の惠の春の初かぜニこゝに又光を分けてやどすかな越の白嶺や雪の故〓ここのもとにうき世を照す光こそ暗き道にも有明の月四人人遂遂したがふ誓よりあまねく匂ふ法の花かな天の戶を押し明方の雲間より神代の月の影ぞ殘れる",
+   "kotobagaki": "神祇部　伊勢にて",
    "author": "",
-   "text": "拾玉集",
+   "text": "神風や御裳濯川のそのかみに契りしことの末を違ふな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518a",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "露磨く玉串のはの玉ゆらも懸し賴みの忘れやはする",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518b",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "述懷の中に",
+   "author": "",
+   "text": "伊勢島や潮干も知らず袖濡て生るかひ無き世にもふる哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518c",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "春のはじめに",
+   "author": "",
+   "text": "今日といへば春のしるしを宮川の岸の杉村色變る也",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518d",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "新玉の年や神代にかへるらむ御裳濯川の春のはつ風",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518e",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "神祇の歌よみける中に",
+   "author": "",
+   "text": "和ぐる光にしるし春の日の惠みに花は咲く世なり鳬",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518f",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "三笠山我世を松の蔭に居てよそに過ぐさむ梅雨の頃",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518g",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "賴もしな佐保の川風神さびて汀の衞八千代とぞ鳴く",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518h",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "日吉七社　大宮　釋迦",
+   "author": "",
+   "text": "いにしへの鶴の林に散る花の匂をよする志賀の浦風",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518i",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "二宮　藥師",
+   "author": "",
+   "text": "朝日さすそなたの空の光こそ山かげ照す主なりけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518j",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "聖眞子　阿彌陀",
+   "author": "",
+   "text": "道をかへて此の世に跡を垂るゝかな終迎へむ紫の雲",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518k",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "八王子　千手",
+   "author": "",
+   "text": "枯れはつる梢に花も咲きぬべし神の惠の春の初かぜ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518l",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "客人　十一面",
+   "author": "",
+   "text": "こゝに又光を分けてやどすかな越の白嶺や雪の故鄕",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518m",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "十禪師　地藏",
+   "author": "",
+   "text": "このもとにうき世を照す光こそ暗き道にも有明の月",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518n",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "三宮　普賢",
+   "author": "",
+   "text": "皆人に遂にしたがふ誓よりあまねく匂ふ法の花かな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518o",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "院の春日社の歌合に、曉月を",
+   "author": "",
+   "text": "天の戶を押し明方の雲間より神代の月の影ぞ殘れる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518p",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "釋敎部　舍利講の次でに十如是を、相",
+   "author": "",
+   "text": "朝毎に鏡の上に見る影の空しかりける世に宿るかな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518q",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "性",
+   "author": "",
+   "text": "樣々に生れきにける世々も皆同じ月こそ胸に澄けれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518r",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "體",
+   "author": "",
+   "text": "春の夜の煙に消えて月かげの殘る姿も世を照しけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518s",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "力",
+   "author": "",
+   "text": "ふり積る雪に撓まぬ松が枝の心强くも春を待つかな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518t",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "作",
+   "author": "",
+   "text": "日をへつゝ巢がく笹蟹一筋に營み暮す果を知らばや",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-akishinogetsusei-1518u",
+   "pid": "873675",
+   "pages": [
+    18
+   ],
+   "no": null,
+   "kotobagaki": "因",
+   "author": "",
+   "text": "種しあれば佛の身共成ぬべし岩にも松は生ひける物を",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -21838,7 +22132,7 @@
     18
    ],
    "no": null,
-   "kotobagaki": "綠",
+   "kotobagaki": "緣",
    "author": "",
    "text": "岸に到る風の知べを思ふ哉苦しき海に舟よそひして",
    "sachu": "",
